@@ -68,3 +68,43 @@ into the next available position, then return the number of kept values.
 ### Run
 
 Run [`remove element.py`](./remove%20element.py) with Python 3.
+
+## LeetCode 3: Longest Substring Without Repeating Characters
+
+Find the length of the longest substring that contains no repeated characters.
+The solution uses a sliding window and a set of characters currently in the
+window.
+
+### Approach: Sliding Window
+
+Use two pointers, `left` and `right`, to represent the current window. Move
+`right` through the string, adding each character to the set. If a character
+is already in the set, remove characters from the left until the repeated
+character is gone. Update the maximum length after every window adjustment.
+
+### Python Concepts
+
+- Functions and `for` loops
+- Sets and set operations
+- Two-pointer sliding-window logic
+- `max()` and string indexing
+- User input and formatted output
+
+### Example
+
+| Input | Output |
+| --- | --- |
+| `abcabcbb` | `3` |
+| `bbbbb` | `1` |
+| `pwwkew` | `3` |
+
+### Complexity
+
+- **Time:** O(n), where *n* is the length of the string.
+- **Auxiliary space:** O(min(n, k)), where *k* is the number of distinct
+  characters.
+
+### Run
+
+Run [`Longest Substring.py`](./Longest%20Substring.py) with Python 3 and enter
+a string when prompted.
